@@ -33,7 +33,7 @@ module "ec2" {
 }
 
 module "s3" {
-  source       = "github.com/ServandoSoto/terraform-s3-module?ref=v1.0.0"
-  bucket_name  = var.bucket_name
-  environment  = var.environment
+  source      = "github.com/ServandoSoto/terraform-s3-module?ref=v1.0.0"
+  bucket_name = var.bucket_name
+  environment = var.environment
 }
